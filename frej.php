@@ -23,7 +23,7 @@ class Frej extends Theme
         $this->grav['twig']->twig_vars['design_version'] = substr(md5($v), 0, 10);
     }
 
-    // Typewriter punctuation: straight quotation marks and apostrophes in everything the site prints.
+    // Typewriter punctuation: straight quotation marks, apostrophes and minute/second marks in everything the site prints.
     public function onOutputGenerated()
     {
         if ($this->isAdmin()) {
@@ -34,8 +34,8 @@ class Frej extends Theme
             return;
         }
         $this->grav->output = str_replace(
-            ["\u{201C}", "\u{201D}", "\u{2018}", "\u{2019}"],
-            ['&quot;', '&quot;', '&#39;', '&#39;'],
+            ["\u{201C}", "\u{201D}", "\u{2018}", "\u{2019}", "\u{2033}", "\u{2032}"],
+            ['&quot;', '&quot;', '&#39;', '&#39;', '&quot;', '&#39;'],
             $out
         );
     }

@@ -20,7 +20,7 @@ form:
             header.duration:
               type: text
               label: Duration (short)
-              help: For the catalogue, for example 11′30″ or c. 60′.
+              help: For the catalogue, for example 11'30" or c. 60'.
             header.duration_long:
               type: text
               label: Duration (written out)
