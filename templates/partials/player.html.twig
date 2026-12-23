@@ -1,0 +1,14 @@
+{# Audio player. Expects: w = the page that holds the file; its header "audio" has file, title, note #}
+{% set au = w.header.audio %}
+{% set afile = au.file ? w.media[au.file] : null %}
+{% if afile %}
+<div class="player" data-player>
+  <button type="button" class="player-btn" aria-label="Play {{ w.title|e }}, {{ au.title|e }}">Play</button>
+  <div class="player-main">
+    <p class="player-title">{{ au.title|e }}{% if au.note %} <span>{{ au.note|e }}</span>{% endif %}</p>
+    <input type="range" class="player-bar" min="0" max="1000" value="0" step="1" aria-label="Position in {{ au.title|e }}">
+  </div>
+  <span class="player-time" aria-hidden="true">0:00</span>
+  <audio preload="metadata" src="{{ afile.url }}"></audio>
+</div>
+{% endif %}

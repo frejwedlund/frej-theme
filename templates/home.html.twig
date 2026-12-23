@@ -16,19 +16,7 @@
   {% set ft = h.featured_text ?: w.header.blurb %}
   {% if ft %}<p class="feat-text">{{ ft|markdown(false) }}</p>{% endif %}
   <p class="more"><a href="{{ w.url }}">About the piece</a></p>
-  {% set demo = h.demo %}
-  {% set dfile = demo.file ? page.media[demo.file] : null %}
-  {% if dfile %}
-  <div class="player" data-player>
-    <button type="button" class="player-btn" aria-label="Play {{ demo.title|e }}">Play</button>
-    <div class="player-main">
-      <p class="player-title">{{ demo.title|e }}{% if demo.note %} <span>{{ demo.note|e }}</span>{% endif %}</p>
-      <input type="range" class="player-bar" min="0" max="1000" value="0" step="1" aria-label="Position in {{ demo.title|e }}">
-    </div>
-    <span class="player-time" aria-hidden="true">0:00</span>
-    <audio preload="metadata" src="{{ dfile.url }}"></audio>
-  </div>
-  {% endif %}
+  {% include 'partials/player.html.twig' with {w: w} %}
 </section>
 {% endif %}
 

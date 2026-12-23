@@ -77,6 +77,16 @@ form:
               type: section
               title: Recording and score
               underline: true
+            header.audio.file:
+              type: text
+              label: Audio file name
+              help: An mp3 uploaded to this page. Shows a player here, and on Home when this work is featured there.
+            header.audio.title:
+              type: text
+              label: Audio title
+            header.audio.note:
+              type: text
+              label: Audio note
             header.youtube:
               type: text
               label: YouTube video ID

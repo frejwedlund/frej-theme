@@ -15,6 +15,10 @@ cover_alt: 'A typewriter with a sheet reading: Panic diaries (2025), for 4 perfo
 cover_focus: 50% 52%
 cover_titles: true
 duration_long: c. 70 minutes
+audio:
+  file: panic-diaries-excerpts.mp3
+  title: Four excerpts
+  note: studio demos
 facts:
 - label: For
   value: K!ART ensemble, four performers
@@ -23,7 +27,7 @@ facts:
 - label: Instruments
   value: Heavily prepared instruments, including guitar played with magnets and bows, detuned vibraphone, and piano prepared with blu-tack and clothespins. Also tuning forks, VHS tapes and martini glasses.
 - label: Texts
-  value: Monologues by the composer; typewriter texts by anonymous contributors
+  value: Frej Wedlund (cassettes), anonymous contributors (typewriter)
 - label: Commissioned by
   value: K!ART and MINU Festival
 - label: Premiere
@@ -58,7 +62,7 @@ excerpt: 'My brain used to think I was having heart attacks. Now it’s strokes.
   And you go, “Oh – my arm was going numb.”
 
   '
-blurb: What happens when you try to make something out of a nervous system in disrepair. The instruments are detuned and prepared with half a kilo of blu-tack, clothespins and magnets. Alongside them are my own monologues on cassette tape, and a self-typing typewriter with texts sent in by others.
+blurb: What happens when you try to make something out of a nervous system in disrepair. The instruments are detuned and prepared with half a kilo of blu-tack, clothespins and magnets. Alongside them are a cassette player and a self-typing typewriter.
 ---
 
 *Panic diaries* is what happens when you try to make something out of a nervous system in disrepair. It’s not quite autobiographical, not quite fictional, and not particularly interested in the difference. The piece moves through panic in its quieter forms. The kind you can mostly hide in public, the kind that just slightly interrupts your ability to function, walk, eat, send an email, but also fills you with crippling existential dread.
@@ -67,4 +71,4 @@ There’s no grand arc or resolution. Just the persistence of sensation, the awk
 
 It’s a small experiment in sitting with discomfort, in trying not to resolve it too quickly. And maybe in figuring out how much you can say out loud before it becomes a bit much.
 
-The monologues on cassette tape are my own. The texts on the typewriter were sent in anonymously by people who answered an open call about their own experiences with panic and anxiety. Huge thanks to everyone who contributed.
+Huge thanks to everyone who sent in texts for the typewriter.

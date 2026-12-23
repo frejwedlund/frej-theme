@@ -697,3 +697,6 @@ main section.direction + section { border-top: 0; }
 .rep-ask p { max-width: none; font-size: 1.0625rem; line-height: 1.6; margin: 0; text-wrap: pretty; }
 .rep-ask a { white-space: nowrap; }
 @media (max-width: 760px) { .rep-ask { margin-top: 1.5rem; } }
+/* audio player on a work page, above the text */
+.work-body .player { margin: 0 0 2.25rem; }
+@media (max-width: 760px) { .work-body .player { margin-bottom: 1.5rem; } }

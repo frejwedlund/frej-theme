@@ -18,6 +18,7 @@
     {% if h.youtube or h.soundcloud or h.media_url %}
       {% include 'partials/embed.html.twig' with {w: page} %}
     {% endif %}
+    {% include 'partials/player.html.twig' with {w: page} %}
     {% if page.content %}
       <div class="prose">{{ page.content|raw }}</div>
     {% endif %}

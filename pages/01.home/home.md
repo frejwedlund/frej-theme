@@ -1,9 +1,5 @@
 ---
 description: Frej Wedlund is a composer from Sweden, based in Copenhagen. Works for soloists, ensembles and orchestra that deal with the quiet, the fragile, and the imperfect.
-demo:
-  title: 'Panic diaries, demo'
-  note: 'placeholder sound'
-  file: demo.mp3
 direction:
   text: 'Warm and fluffy, but fragile'
   source: 'A dirge for you and me'
