@@ -705,3 +705,5 @@ main section.direction + section { border-top: 0; }
   .work-head.cover-titles h1, .work-head.cover-titles .sub { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   .work-head.cover-titles .hero-cover { margin-top: 0; }
 }
+/* home on phones: the photo starts between "for" and "4 performers" */
+@media (max-width: 760px) { .bleed img { object-position: 58% 58%; } }
