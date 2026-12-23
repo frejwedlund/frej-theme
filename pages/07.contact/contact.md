@@ -1,5 +1,5 @@
 ---
-description: Get in touch with composer Frej Wedlund about performances, commissions, scores and parts.
+description: Get in touch with composer and music engraver Frej Wedlund about performances, commissions, scores, parts and engraving.
 cover: table.jpg
 cover_alt: 'Boots under a café table'
 cover_credit: ''
@@ -45,3 +45,5 @@ form:
 Write to me about performances, commissions, scores and parts.
 
 Many of my works are published by [Edition S](https://edition-s.dk/composers/frej-wedlund) in Copenhagen, and some by Gehrmans Musikförlag in Stockholm. For unpublished works, get in touch and I’ll send the materials.
+
+I also work as a music engraver, and engraving inquiries are welcome here too.
