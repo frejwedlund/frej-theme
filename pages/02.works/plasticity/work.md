@@ -26,7 +26,7 @@ facts:
 - label: Distinctions
   value: Selected for Young Nordic Music 2019, festival mise-en 2019, Nordic Music Days 2019 and Universal Artists festival 2019. Longlisted for the Ivan Juritz Prize 2019.
 quote:
-  text: We are given an exciting balance between harmonic and warped materials. High-pitched tone pirouettes are mixed with muted sections where the instruments breathe together. Other moments cut like nails on chalkboards or literally sound like air raid sirens. An imaginative moment with beautiful interplay between the ensemble.
+  text: We’re given an exciting balance between harmonic and warped materials. High-pitched tone pirouettes are mixed with muted sections where the instruments breathe together. Other moments cut like nails on chalkboards or literally sound like air raid sirens. An imaginative moment with beautiful interplay between the ensemble.
   source: Piteå-Tidningen (free translation)
 blurb: Written for the Arditti Quartet. It deals with an elasticity of musical time, and with a first violin that keeps reaching upwards against a composed silence.
 ---

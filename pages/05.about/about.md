@@ -57,14 +57,14 @@ before: '
   Nowadays based in Copenhagen, I feel like I have found my focal point at last – but that is likely a naive notion.
 
   '
-portrait: about.jpg
+portrait: gate.jpg
 portrait_alt: Frej Wedlund
 portrait_credit: ''
 short_bio: Frej Wedlund (b. 1991, Frösön, Sweden) is a composer based in Copenhagen. His music has been performed in 15 countries by ensembles including the Arditti Quartet, Ensemble intercontemporain and Cikada Ensemble, at festivals like Gaudeamus Muziekweek, ManiFeste and Nordic Music Days. He studied at the Royal College of Music in Stockholm and the Royal Danish Academy of Music in Copenhagen. His works are published by Edition S and Gehrmans Musikförlag.
 press_photos:
 - street.jpg
 - doorway.jpg
-- gate.jpg
+- about.jpg
 - close.jpg
 - street-upright.jpg
 - doorway-upright.jpg
