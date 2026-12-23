@@ -692,3 +692,8 @@ main section.direction + section { border-top: 0; }
   .engraving-top .quote p { font-size: 0.9375rem; line-height: 1.7; }
   .engraving-ask, .engraving-ask p { max-width: none; }
 }
+/* repertoire: closing line below the list */
+.rep-ask { margin-top: 2.75rem; }
+.rep-ask p { max-width: none; font-size: 1.0625rem; line-height: 1.6; margin: 0; text-wrap: pretty; }
+.rep-ask a { white-space: nowrap; }
+@media (max-width: 760px) { .rep-ask { margin-top: 1.5rem; } }

@@ -11,4 +11,4 @@ title: Repertoire
 menu: Repertoire
 ---
 
-
+If you’re interested in playing one of these, the published ones are available from [Edition S](https://edition-s.dk/composers/frej-wedlund) and Gehrmans Musikförlag. For the others, [get in touch](/contact) and I’ll send you the score.

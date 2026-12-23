@@ -26,7 +26,7 @@ facts:
   value: Clarinet, percussion and piano (2019 version)
 - label: Distinctions
   value: Selected in the 113 Composers Collective call for scores 2018 and the MusArt Kaleidoscope call for scores 2019
-blurb: Fragments and lines against things that stay still. It is as much about the space around each sound as about the sounds themselves, and it holds its expressivity back. It began as a drawing, with timings but no decisions yet about specific pitches and rhythms.
+blurb: It began as a drawing, with timings but no decisions yet about specific pitches and rhythms. It became fragments and lines set against things that stay still, with a lot of space around each sound.
 ---
 
 *Isolated strands of reflection* was conceived as a piece involved with the space surrounding distinct sound events and a withheld expressivity. The primary material of the piece consists of fragments and lines, contrasted with static elements. It began as a drawing, with timings but no decisions yet about specific pitches and rhythms.

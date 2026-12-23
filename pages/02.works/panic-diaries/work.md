@@ -58,7 +58,7 @@ excerpt: 'My brain used to think I was having heart attacks. Now it’s strokes.
   And you go, “Oh – my arm was going numb.”
 
   '
-blurb: What happens when you try to make something out of a nervous system in disrepair. Everything is detuned, prepared with half a kilo of blu-tack, clothespins and magnets, and slightly falling apart, alongside a self-typing typewriter, a cassette player, and my own and others’ texts.
+blurb: What happens when you try to make something out of a nervous system in disrepair. The instruments are detuned and prepared with half a kilo of blu-tack, clothespins and magnets. Alongside them are a self-typing typewriter, a cassette player, and texts by me and others.
 ---
 
 *Panic diaries* is what happens when you try to make something out of a nervous system in disrepair. It’s not quite autobiographical, not quite fictional, and not particularly interested in the difference. The piece moves through panic in its quieter forms. The kind you can mostly hide in public, the kind that just slightly interrupts your ability to function, walk, eat, send an email, but also fills you with crippling existential dread.

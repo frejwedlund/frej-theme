@@ -23,7 +23,7 @@ facts:
   value: Gamechanger Audio Plus sustain pedal (can be loaned from the composer), guitar amp and overdrive pedal
 - label: Distinctions
   value: Selected in Score Follower’s call for scores
-blurb: Blues licks, microtonal scordatura, falsetto singing, and traces of Beethoven and Bob Dylan. It sits somewhere between contemporary music and the guitar as a singer-songwriter instrument.
+blurb: Blues licks, microtonal scordatura, falsetto singing, and traces of Beethoven and Bob Dylan. It ended up as a sort of stylized “noodling”.
 ---
 
 *Just another campfire song* was written for my dear friend Mikkel Schou of [K!ART ensemble](https://klart.net/). We started talking about it somewhere during Covid lockdown (or maybe somewhat before?) and I ended up throwing away sketch after sketch.

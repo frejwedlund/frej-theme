@@ -28,7 +28,7 @@ facts:
 quote:
   text: We’re given an exciting balance between harmonic and warped materials. High-pitched tone pirouettes are mixed with muted sections where the instruments breathe together. Other moments cut like nails on chalkboards or literally sound like air raid sirens. An imaginative moment with beautiful interplay between the ensemble.
   source: Piteå-Tidningen (free translation)
-blurb: Written for the Arditti Quartet. It deals with an elasticity of musical time, and with a first violin that keeps reaching upwards against a composed silence.
+blurb: Written for the Arditti Quartet. The first violin keeps reaching upwards, while the music around it keeps halting. The climax is a 40-second fermata on an unstable harmonic chord, and the piece ends in a drone.
 ---
 
 *Plasticity* was written for the [Arditti Quartet](https://ardittiquartet.com/) at the [Time of Music/Musiikin aika](https://musiikinaika.org/) masterclasses. It deals, on a basic level, with an elasticity (or plasticity) of musical time. More importantly, however, it deals with a constant struggle, represented by the 1st violin, reaching ever upwards, and a rhetoric relationship between a fluid yet halting material and a form of “composed” silence. The climax and ending both represent the most extreme take on musical time of the work, with the former being a 40″ fermata on an unstable harmonic chord, and the latter being a 1′20″, freely notated drone section, ending the piece.
