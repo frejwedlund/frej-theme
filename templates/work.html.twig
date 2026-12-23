@@ -19,7 +19,6 @@
       {% include 'partials/embed.html.twig' with {w: page} %}
     {% endif %}
     {% if page.content %}
-      <h2 class="u">{{ h.note_label ?: 'Program note' }}</h2>
       <div class="prose">{{ page.content|raw }}</div>
     {% endif %}
   </div>
