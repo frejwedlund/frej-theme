@@ -21,9 +21,9 @@ facts:
   value: April 2021, Pulsar Festival, Royal Danish Academy of Music, Copenhagen
 - label: Also for
   value: Solo cello (2022, recomposed rather than arranged)
-blurb: About waking up way too early on a summer morning, slightly hungover, and not being able to go back to sleep. Two violins, mostly in harmonics, one of them with its lowest string tuned slightly flat.
+blurb: This piece is about waking up way too early on a summer morning, slightly hungover, and not being able to go back to sleep. And probably some other things too.
 ---
 
-*Morning lights* is about waking up way too early on a summer morning, slightly hungover, and not being able to go back to sleep. That is also largely how it was written.
+*Morning lights* is about waking up way too early on a summer morning, slightly hungover, and not being able to go back to sleep. And probably some other things too. It was largely written hungover on an early summer morning.
 
-The two violins play mostly harmonics, trills and slow glissandi, as smoothly as possible and with hardly any vibrato. The lowest string of the second violin is tuned a third of a semitone flat, so some of its notes sit slightly beside those of the first.
+It’s mostly harmonics, trills and slow glissandi, very legato and with hardly any vibrato. The second violin has its lowest string tuned a third of a semitone flat.
