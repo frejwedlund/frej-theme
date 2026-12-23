@@ -677,3 +677,10 @@ main section.direction + section { border-top: 0; }
 }
 /* photo strips at the top of list pages: lower on wide screens */
 @media (min-width: 761px) { .top-photo img { height: clamp(150px, 16vw, 270px); } }
+/* engraving page: text, quote, score samples across the full column */
+.engraving .prose { margin-top: 2rem; }
+.engraving .quote { margin: 2.5rem 0 3rem; }
+.sample { margin: 0 0 2.5rem; }
+.sample img { display: block; width: 100%; height: auto; }
+.sample figcaption { font-size: 0.8125rem; color: var(--soft); margin-top: 0.6rem; }
+@media (max-width: 760px) { .engraving .prose { margin-top: 1.25rem; } .engraving .quote { margin: 1.5rem 0 1.75rem; } .sample { margin-bottom: 1.5rem; } }

@@ -46,4 +46,4 @@ Write to me about performances, commissions, scores and parts.
 
 Many of my works are published by [Edition S](https://edition-s.dk/composers/frej-wedlund) in Copenhagen, and some by Gehrmans Musikförlag in Stockholm. For unpublished works, get in touch and I’ll send the materials.
 
-I also work as a music engraver, and engraving inquiries are welcome here too.
+I also work as a [music engraver](/engraving), and engraving inquiries are welcome here too.

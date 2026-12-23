@@ -1,0 +1,19 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+{% set h = page.header %}
+<section class="engraving">
+  <h1 class="page-title">{{ page.title|e }}</h1>
+  <div class="prose">{{ page.content|raw }}</div>
+  {% if h.quote.text %}
+  <blockquote class="quote">
+    <p>"{{ h.quote.text|e }}"</p>
+    <footer>{{ h.quote.source|e }}</footer>
+  </blockquote>
+  {% endif %}
+  {% for s in h.samples %}
+    {% set img = page.media[s.image] %}
+    {% if img %}<figure class="sample"><a href="{{ img.url }}"><img src="{{ img.url }}" width="{{ img.get('width') }}" height="{{ img.get('height') }}" alt="Score sample: {{ s.caption|e }}" loading="lazy"></a><figcaption>{{ s.caption|e }}</figcaption></figure>{% endif %}
+  {% endfor %}
+  {% if h.closing %}<div class="prose engraving-ask">{{ h.closing|markdown }}</div>{% endif %}
+</section>
+{% endblock %}
