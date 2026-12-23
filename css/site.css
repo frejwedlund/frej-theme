@@ -700,3 +700,4 @@ main section.direction + section { border-top: 0; }
 /* audio player on a work page, above the text */
 .work-body .player { margin: 0 0 2.25rem; }
 @media (max-width: 760px) { .work-body .player { margin-bottom: 1.5rem; } }
+.work-body .player-title span { display: block; margin: 0.15rem 0 0; }

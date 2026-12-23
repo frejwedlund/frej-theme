@@ -17,7 +17,7 @@ cover_titles: true
 duration_long: c. 70 minutes
 audio:
   file: panic-diaries-excerpts.mp3
-  title: Four excerpts
+  title: Excerpts from acoustic movements
   note: studio demos
 facts:
 - label: For
