@@ -675,3 +675,5 @@ main section.direction + section { border-top: 0; }
   .about-open .about-top > figure { grid-column: 2; grid-row: 1 / span 2; margin-top: 0.4rem; }
   .about-open { margin-right: calc(-1 * var(--out)); }
 }
+/* photo strips at the top of list pages: lower on wide screens */
+@media (min-width: 761px) { .top-photo img { height: clamp(150px, 16vw, 270px); } }
