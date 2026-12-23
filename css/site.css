@@ -665,3 +665,13 @@ main section.direction + section { border-top: 0; }
   main .quote p, main .work-body p.label, main section p.label { font-size: 0.9375rem; line-height: 1.6; }
   .embed a.load { font-size: 0.9375rem; }
 }
+/* about, wide screens: the photo in its own column, reaching out past the navigation; the text keeps the page's left edge */
+@media (min-width: 1000px) {
+  .about-open { --out: clamp(0rem, (100vw - 68rem) / 2 - 1.5rem, 17rem); display: grid; grid-template-columns: minmax(0, 1fr) clamp(15rem, 20vw, 17rem); grid-template-rows: auto 1fr; column-gap: clamp(3rem, 5vw, 5rem); align-items: start; padding-top: 3.5rem; }
+  .about-open .about-top { display: contents; }
+  .about-open > h1 { grid-column: 1; grid-row: 1; max-width: 50rem; margin: 0 0 2.25rem; }
+  .about-open .about-top > div { grid-column: 1; grid-row: 2; }
+  .about-open .prose p { max-width: 44rem; }
+  .about-open .about-top > figure { grid-column: 2; grid-row: 1 / span 2; margin-top: 0.4rem; }
+  .about-open { margin-right: calc(-1 * var(--out)); }
+}
