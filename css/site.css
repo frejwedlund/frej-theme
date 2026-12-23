@@ -521,8 +521,7 @@ main section.direction + section { border-top: 0; }
 /* top photos: a lower band */
 .top-photo img, .hero-cover img { height: clamp(150px, 25vw, 400px); }
 /* work pages whose photo already shows the title: on wide screens the typed heading is hidden from view
-   (still in the page for screen readers, text-only browsers and search engines); on phones, where the
-   photo text is too small to read, the heading stays visible */
+   (still in the page for screen readers, text-only browsers and search engines); phones have their own rule further down */
 @media (min-width: 761px) {
   .work-head.cover-titles h1, .work-head.cover-titles .sub { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   .work-head.cover-titles .hero-cover { margin-top: 1.25rem; }
@@ -701,3 +700,10 @@ main section.direction + section { border-top: 0; }
 .work-body .player { margin: 0 0 2.25rem; }
 @media (max-width: 760px) { .work-body .player { margin-bottom: 1.5rem; } }
 .work-body .player-title span { display: block; margin: 0.15rem 0 0; }
+/* the photo carries the title: the typed one is hidden on phones too (it stays for screen readers and search engines) */
+@media (max-width: 760px) {
+  .work-head.cover-titles h1, .work-head.cover-titles .sub { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  /* zoomed in on the typed title of the Panic diaries photo */
+  .work-head.cover-titles .hero-cover { margin-top: 0; height: 46vw; overflow: hidden; }
+  .work-head.cover-titles .hero-cover img { width: 222vw; max-width: none; height: auto; margin: -43.6vw 0 0 -111vw; }
+}
