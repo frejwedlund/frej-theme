@@ -67,4 +67,4 @@ There’s no grand arc or resolution. Just the persistence of sensation, the awk
 
 It’s a small experiment in sitting with discomfort, in trying not to resolve it too quickly. And maybe in figuring out how much you can say out loud before it becomes a bit much.
 
-*Panic diaries* includes anonymous texts written specifically for this piece by individuals who responded to open calls for contributions about experiences with panic and anxiety. The texts are unedited; longer submissions may be excerpted, which was made clear during the submission process. While the words remain untouched, the presentation – including the musical setting – inevitably reframes them.
+Some of the texts were sent in anonymously by people who answered an open call about their own experiences with panic and anxiety. Huge thanks to everyone who contributed.
