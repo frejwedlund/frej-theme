@@ -1,0 +1,4 @@
+  <blockquote>
+    <p>{{ d.text|replace({'“': "'", '”': "'", '’': "'", '‘': "'"})|e }}</p>
+    {% if d.source %}<footer>from <cite>{{ d.source|e }}</cite></footer>{% endif %}
+  </blockquote>

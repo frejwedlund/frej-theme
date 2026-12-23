@@ -1,0 +1,36 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+{% set h = page.header %}
+{% set portrait = h.portrait ? page.media[h.portrait] : null %}
+<section class="about-open">
+  {% if h.opening %}<h1>{{ h.opening|e }}</h1>{% endif %}
+  <div class="about-top">
+    <div>
+      {% if h.now_title %}<h2 class="about-sub">{{ h.now_title|e }}</h2>{% endif %}
+      <div class="prose">{{ h.now|markdown }}</div>
+    </div>
+    {% if portrait %}
+    <figure>
+      <img src="{{ portrait.cropZoom(900, 1125).quality(82).url }}" width="900" height="1125" alt="{{ h.portrait_alt|e }}">
+      {% if h.portrait_credit %}<figcaption>{{ h.portrait_credit|e }}</figcaption>{% endif %}
+    </figure>
+    {% endif %}
+  </div>
+</section>
+
+{% set pq = grav.pages.find(h.press_quote_from ?: '/works/plasticity') %}
+{% if pq and pq.header.quote.text %}
+<blockquote class="praise-top band about-praise">
+  {% set short = pq.header.quote.text|split('. ')|slice(0, 2)|join('. ') %}
+  <p>"{{ short|e }}{% if short|last != '.' %}.{% endif %}"</p>
+  <footer>{{ pq.header.quote.source|e }}, on <a href="{{ pq.url }}">{{ pq.title|e }}</a></footer>
+</blockquote>
+{% endif %}
+
+<section>
+  <div class="about-block">
+    <div class="prose about-cols">{{ h.before|markdown }}</div>
+  </div>
+  <p class="more" style="margin-top:2.5rem"><a href="{{ base_url }}/cv">CV, short bio and press photos</a></p>
+</section>
+{% endblock %}

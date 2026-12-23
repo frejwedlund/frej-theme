@@ -1,0 +1,26 @@
+title: Text
+extends@: default
+
+form:
+  fields:
+    tabs:
+      fields:
+        content:
+          fields:
+            header.date:
+              type: datetime
+              label: Date
+              help: Decides the order. The newest text comes first on the Texts page. Shown as month and year unless you write something below.
+              toggleable: false
+            header.when:
+              type: text
+              label: Date as shown
+              help: Optional, for example 2019 or Winter 2026.
+            header.preview:
+              type: textarea
+              label: Preview
+              help: Optional. A sentence or two shown beside the title once the text is no longer the newest. If empty, the beginning of the text is used.
+            header.description:
+              type: textarea
+              label: Description for search engines
+              help: Optional. One or two sentences shown in search results and link previews.

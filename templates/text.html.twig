@@ -1,0 +1,11 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+<section class="text-page">
+  <article class="text">
+    <h1 class="text-title">{{ page.title|e }}</h1>
+    <p class="text-when">{{ (page.header.when ?: page.date|date('F Y'))|e }}</p>
+    <div class="prose">{{ page.content|raw }}</div>
+  </article>
+  <p class="more" style="margin-top:3rem"><a href="{{ page.parent.url }}">All texts</a></p>
+</section>
+{% endblock %}

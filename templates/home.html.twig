@@ -1,0 +1,83 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+{% set h = page.header %}
+{% set w = h.featured ? grav.pages.find(h.featured) : null %}
+
+{% if w %}
+{% set cover = w.header.cover ? w.media[w.header.cover] : null %}
+<section class="feat feat-first">
+  {% if cover %}
+    <a class="bleed" href="{{ w.url }}"><img src="{{ cover.cropZoom(2400, 1200).quality(82).url }}" width="2400" height="1200" alt="{{ w.header.cover_alt ?: w.title }}"></a>
+  {% endif %}
+  <div class="feat-line">
+    <h2 class="feat-h"><span>{{ h.featured_label ?: 'Latest major work' }}:</span> <a href="{{ w.url }}">{{ w.title|e }}</a></h2>
+    <p>{{ w.header.year }}{% if w.header.forces %} · {{ w.header.forces|e }}{% endif %}{% if w.header.duration %} · {{ w.header.duration|e }}{% endif %}</p>
+  </div>
+  {% set ft = h.featured_text ?: w.header.blurb %}
+  {% if ft %}<p class="feat-text">{{ ft|markdown(false) }}</p>{% endif %}
+  <p class="more"><a href="{{ w.url }}">About the piece</a></p>
+  {% set demo = h.demo %}
+  {% set dfile = demo.file ? page.media[demo.file] : null %}
+  {% if dfile %}
+  <div class="player" data-player>
+    <button type="button" class="player-btn" aria-label="Play {{ demo.title|e }}">Play</button>
+    <div class="player-main">
+      <p class="player-title">{{ demo.title|e }}{% if demo.note %} <span>{{ demo.note|e }}</span>{% endif %}</p>
+      <input type="range" class="player-bar" min="0" max="1000" value="0" step="1" aria-label="Position in {{ demo.title|e }}">
+    </div>
+    <span class="player-time" aria-hidden="true">0:00</span>
+    <audio preload="metadata" src="{{ dfile.url }}"></audio>
+  </div>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if h.direction.text %}
+<section class="direction dir-between">
+{% include 'partials/dirquote.html.twig' with {d: h.direction} %}
+</section>
+{% endif %}
+
+<section class="intro intro-second">
+  <h1 class="sr-only">{{ site.title|e }}, composer</h1>
+  {% if h.intro %}<p class="intro-lead">{{ h.intro|e }}</p>{% endif %}
+  {% if h.intro2 %}<p>{{ h.intro2|markdown(false) }}</p>{% endif %}
+  {% if h.names %}<p>{{ h.names|e }}</p>{% endif %}
+  <p class="more"><a href="{{ base_url }}/about">About</a></p>
+</section>
+
+{% if h.praise.text %}
+<blockquote class="praise-top band praise-after">
+  <p>"{{ h.praise.text|e }}"</p>
+  <footer>{{ h.praise.source|e }}{% if h.praise.work %} {% if h.praise.link %}<a href="{{ h.praise.link }}" rel="noopener">{{ h.praise.work|e }}</a>{% else %}{{ h.praise.work|e }}{% endif %}{% endif %}</footer>
+</blockquote>
+{% endif %}
+
+{% if h.upcoming %}
+<section>
+  <h2 class="u">Upcoming</h2>
+  <ul class="dated">
+    {% for item in h.upcoming %}
+      <li><time>{{ item.when|e }}</time><span>{{ item.text|markdown(false) }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if h.lately %}
+<section>
+  <h2 class="u">Lately</h2>
+  <ul class="dated">
+    {% for item in h.lately %}
+      <li><time>{{ item.when|e }}</time><span>{{ item.text|markdown(false) }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+
+<section class="home-ask">
+  {% set es = null %}{% for l in site.links %}{% if 'Edition' in l.label %}{% set es = l.url %}{% endif %}{% endfor %}
+  <p>Many of <a href="{{ base_url }}/repertoire">my works</a> are available from {% if es %}<a href="{{ es }}" rel="noopener">Edition S</a>{% else %}Edition S{% endif %}. For an unpublished piece, or to talk about a new one, please <a href="{{ base_url }}/contact">get in touch</a>, I’d love to hear from you.</p>
+</section>
+{% endblock %}

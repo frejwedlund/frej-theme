@@ -1,0 +1,53 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+{% set h = page.header %}
+{% set pdf = h.pdf ? page.media[h.pdf] : null %}
+<section class="cv-head">
+  <h1 class="page-title">{{ page.title|e }}</h1>
+  <p class="cv-meta mono">
+    {% if h.updated %}Last updated {{ h.updated|e }}{% endif %}
+    <span class="print-only"> · frejwedlund.se</span>
+    {% if pdf %}<span class="cv-sep"> · </span><a class="no-print" href="{{ pdf.url }}">Download as PDF</a>{% endif %}
+  </p>
+  {% if page.content %}<div class="prose" style="margin-top:2rem">{{ page.content|raw }}</div>{% endif %}
+</section>
+{% for block in h.blocks %}
+<section class="cv-block">
+  <h2>{{ block.title|e }}</h2>
+  <div>
+  {% for group in block.groups %}
+    {% if group.title %}<h3>{{ group.title|e }}</h3>{% endif %}
+    <ul class="cv-list">
+      {% for item in group.items %}
+        {% if item.name is defined %}
+          <li><strong>{{ item.name|e }}</strong><br>{{ item.text|e }}{% if item.quote %}<span class="cv-quote">{{ item.quote|replace({'“': '"', '”': '"', '’': "'", '‘': "'"})|e }}</span>{% endif %}</li>
+        {% else %}
+          <li class="cv-para">{{ item|markdown(false) }}</li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+{% set ab = grav.pages.find('/about') %}
+{% if ab and (ab.header.short_bio or ab.header.press_photos) %}
+<section class="cv-block no-print" id="press">
+  <h2>Press material</h2>
+  <div>
+  {% if ab.header.short_bio %}<p class="short-bio">{{ ab.header.short_bio|e }}</p>{% endif %}
+  {% if ab.header.press_photos %}
+  <div class="gallery" style="margin-top:2rem">
+    {% for name in ab.header.press_photos %}
+      {% set img = ab.media[name] %}
+      {% if img %}
+        <figure style="margin:0"><a href="{{ img.url }}"><img src="{{ img.cropZoom(900, 675).quality(82).url }}" width="900" height="675" alt="Frej Wedlund, press photo" loading="lazy"></a></figure>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% if ab.header.press_note %}<p class="mono" style="margin-top:1rem;color:var(--soft)">{{ ab.header.press_note|e }}</p>{% endif %}
+  {% endif %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

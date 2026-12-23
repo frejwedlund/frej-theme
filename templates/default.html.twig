@@ -1,0 +1,7 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+<section>
+  <h1 class="page-title">{{ page.title|e }}</h1>
+  <div class="prose" style="margin-top:2rem">{{ page.content|raw }}</div>
+</section>
+{% endblock %}

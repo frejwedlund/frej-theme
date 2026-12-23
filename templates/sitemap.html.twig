@@ -1,0 +1,9 @@
+{% extends 'partials/base.html.twig' %}
+{% macro walk(list, xml) %}{% import _self as m %}{% for p in list %}{% if p.published and p.routable and not p.header.sitemap_skip and p.template != 'error' %}
+  {% if xml %}<url><loc>{{ p.url(true, true)|e }}</loc></url>{% else %}<li><a href="{{ p.url }}">{{ p.title|e }}</a></li>{% endif %}{% endif %}{{ m.walk(p.children, xml) }}{% endfor %}{% endmacro %}
+{% block content %}{% import _self as m %}
+<section>
+  <h1 class="page-title">{{ page.title|e }}</h1>
+  <ul>{{ m.walk(pages.children, false) }}</ul>
+</section>
+{% endblock %}

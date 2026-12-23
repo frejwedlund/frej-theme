@@ -1,0 +1,26 @@
+name: Frej
+slug: frej
+type: theme
+version: 1.0.0
+description: Theme for frejwedlund.se. Quiet typographic layout with a works catalogue.
+icon: music
+author:
+  name: Frej Wedlund
+license: MIT
+dependencies:
+  - { name: grav, version: '>=2.0.0' }
+
+form:
+  validation: loose
+  fields:
+    noindex:
+      type: toggle
+      label: Hide from search engines
+      help: Keep this on while the site is on a test address. Turn it off at launch.
+      highlight: 0
+      default: 1
+      options:
+        1: 'Yes'
+        0: 'No'
+      validate:
+        type: bool

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{% macro walk(list, xml) %}{% import _self as m %}{% for p in list %}{% if p.published and p.routable and not p.header.sitemap_skip and p.template != 'error' %}
+  {% if xml %}<url><loc>{{ p.url(true, true)|e }}</loc></url>{% else %}<li><a href="{{ p.url }}">{{ p.title|e }}</a></li>{% endif %}{% endif %}{{ m.walk(p.children, xml) }}{% endfor %}{% endmacro %}{% import _self as m %}{{ m.walk(pages.children, true) }}
+</urlset>

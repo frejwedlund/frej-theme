@@ -1,0 +1,30 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+{% set wp = grav.pages.find('/works') %}
+{% set works = wp.collection({'items': '@self.children', 'order': {'by': 'date', 'dir': 'desc'}}) %}
+{% set filters = {'solo': 'Solo', 'chamber': 'Chamber', 'large': 'Large ensemble and orchestra'} %}
+<section>
+  <h1 class="page-title">{{ page.title|e }}</h1>
+  {% set cover = page.header.cover ? page.media[page.header.cover] : null %}
+  {% if cover %}<figure class="top-photo">{% set cw = min(cover.get('width'), 2200) %}{% set ch = (cw * cover.get('height') / cover.get('width'))|round %}<img src="{{ cover.cropZoom(cw, ch).quality(82).url }}" width="{{ cw }}" height="{{ ch }}" alt="{{ page.header.cover_alt|e }}" style="object-position: {{ page.header.cover_focus ?: '50% 50%' }}">{% if page.header.cover_credit %}<figcaption>{{ page.header.cover_credit|e }}</figcaption>{% endif %}</figure>{% endif %}
+  <div class="filters" role="group" aria-label="Filter works by forces">
+    <button type="button" id="f-all" data-filter="all" aria-pressed="true">All</button>
+    {% for key, label in filters %}
+      <button type="button" id="f-{{ key }}" data-filter="{{ key }}" aria-pressed="false">{{ label }}</button>
+    {% endfor %}
+  </div>
+  <p class="count" id="count" aria-live="polite">{{ works|length }} works</p>
+
+  <ul class="catalogue" id="catalogue">
+    {% for w in works %}
+      <li data-cat="{{ (w.header.category ?: [])|join(' ') }}">
+        <span class="yr">{{ w.header.year }}</span>
+        <span class="title">{% if w.routable %}<a href="{{ w.url }}">{{ w.title|e }}</a>{% elseif w.header.link %}<a href="{{ w.header.link }}" rel="noopener">{{ w.title|e }}</a>{% else %}{{ w.title|e }}{% endif %}</span>
+        <span class="forces">{{ w.header.forces|e }}</span>
+        <span class="dur">{{ w.header.duration|e }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+  {% if page.content %}<div class="prose" style="margin-top:2.5rem">{{ page.content|raw }}</div>{% endif %}
+</section>
+{% endblock %}

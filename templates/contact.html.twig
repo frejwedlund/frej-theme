@@ -1,0 +1,10 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+<section>
+  <h1 class="page-title">{{ page.title|e }}</h1>
+  {% set cover = page.header.cover ? page.media[page.header.cover] : null %}
+  {% if cover %}<figure class="top-photo">{% set cw = min(cover.get('width'), 2200) %}{% set ch = (cw * cover.get('height') / cover.get('width'))|round %}<img src="{{ cover.cropZoom(cw, ch).quality(82).url }}" width="{{ cw }}" height="{{ ch }}" alt="{{ page.header.cover_alt|e }}" style="object-position: {{ page.header.cover_focus ?: '50% 50%' }}">{% if page.header.cover_credit %}<figcaption>{{ page.header.cover_credit|e }}</figcaption>{% endif %}</figure>{% endif %}
+  <div class="prose" style="margin-top:2rem">{{ page.content|raw }}</div>
+  <div class="contact-form">{% include "forms/form.html.twig" %}</div>
+</section>
+{% endblock %}

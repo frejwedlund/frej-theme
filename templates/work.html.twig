@@ -1,0 +1,82 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+{% set h = page.header %}
+{% set meta %}{{ h.year }}{% if h.forces %} · {{ h.forces|e }}{% endif %}{% if h.duration %} · {{ h.duration_long ?: h.duration }}{% endif %}{% endset %}
+{% set photo_title = h.cover_titles and h.cover %}
+<section class="work-head{% if photo_title %} cover-titles{% endif %}">
+  <p class="label"><a href="{{ page.parent.url }}">{{ page.parent.title|e }}</a></p>
+  <h1>{{ page.title|e }}</h1>
+  {% if h.subtitle and h.subtitle|slice(0, 4) != 'for ' %}<p class="sub">{{ h.subtitle|e }}</p>{% endif %}
+  {% if not photo_title %}<p class="work-meta">{{ meta|trim|raw }}</p>{% endif %}
+  {% set cover = h.cover ? page.media[h.cover] : null %}
+  {% if cover %}<div class="hero-cover{% if not photo_title %} wide-only{% endif %}">{% set cw = min(cover.get('width'), 2200) %}{% set ch = (cw * cover.get('height') / cover.get('width'))|round %}<img src="{{ cover.cropZoom(cw, ch).quality(82).url }}" width="{{ cw }}" height="{{ ch }}" alt="{{ h.cover_alt ?: page.title }}"{% if not photo_title %} loading="lazy"{% endif %} style="object-position: {{ h.cover_focus ?: '50% 50%' }}">{% if h.cover_credit %}<p class="credit">{{ h.cover_credit|e }}</p>{% endif %}</div>{% endif %}
+  {% if photo_title %}<p class="work-meta">{{ meta|trim|raw }}</p>{% endif %}
+</section>
+
+<section class="work-body">
+  <div class="note">
+    {% if h.youtube or h.soundcloud or h.media_url %}
+      {% include 'partials/embed.html.twig' with {w: page} %}
+    {% endif %}
+    {% if page.content %}
+      <h2 class="u">{{ h.note_label ?: 'Program note' }}</h2>
+      <div class="prose">{{ page.content|raw }}</div>
+    {% endif %}
+  </div>
+
+  <dl class="facts-list">
+    {% for f in h.facts %}
+      <div><dt>{{ f.label|e }}</dt><dd>{{ f.value|markdown }}</dd></div>
+    {% endfor %}
+    {% if h.score_url %}
+      <div><dt>Score</dt><dd><a href="{{ h.score_url }}">{{ h.score_label ?: 'View the score' }}</a></dd></div>
+    {% else %}
+      <div><dt>Score and materials</dt><dd><a href="{{ base_url }}/contact">Get in touch</a></dd></div>
+    {% endif %}
+  </dl>
+</section>
+
+{% if h.quote.text %}
+<section>
+  <blockquote class="quote">
+    <p>{{ h.quote.text|replace({'“': '"', '”': '"', '’': "'", '‘': "'"})|e }}</p>
+    <footer>{{ h.quote.source|e }}</footer>
+  </blockquote>
+</section>
+{% endif %}
+
+{% if h.excerpt %}
+<section>
+  <p class="label">{{ h.excerpt_title ?: 'A text from the piece' }}</p>
+  <div class="from-piece">{{ h.excerpt|markdown }}</div>
+</section>
+{% endif %}
+
+{% set images = [] %}
+{% for name, img in page.media.images %}{% if name != h.cover %}{% set images = images|merge([img]) %}{% endif %}{% endfor %}
+{% if images|length %}
+<section>
+  <p class="label">{{ h.gallery_label ?: 'Images' }}</p>
+  <div class="gallery">
+    {% for img in images %}
+      <figure style="margin:0"><img src="{{ img.cropZoom(900, 675).quality(82).url }}" width="900" height="675" alt="{{ img.meta.alt_text ?: page.title }}" loading="lazy"></figure>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{# next work in the Selected works order (newest first); after the last one, back to the first #}
+{% set next = null %}{% set first = null %}{% set found = false %}
+{% for w in page.parent.collection({'items': '@self.children', 'order': {'by': 'date', 'dir': 'desc'}}) %}
+  {% if w.routable and w.header.blurb %}
+    {% if not first %}{% set first = w %}{% endif %}
+    {% if found and not next %}{% set next = w %}{% endif %}
+    {% if w.route == page.route %}{% set found = true %}{% endif %}
+  {% endif %}
+{% endfor %}
+{% set next = next ?: first %}
+<section class="work-next">
+  {% if next and next.route != page.route %}<p>Next: <a href="{{ next.url }}">{{ next.title|e }}</a></p>{% endif %}
+  <p class="more"><a href="{{ page.parent.url }}">Selected works</a> &nbsp;·&nbsp; <a href="{{ base_url }}/repertoire">Full repertoire</a></p>
+</section>
+{% endblock %}

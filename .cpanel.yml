@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export SITE=$HOME/new.frejwedlund.se/grav-admin
+    - test -d $SITE/user/themes
+    - /bin/mkdir -p $SITE/user/themes/frej
+    - /bin/cp -Rf blueprints blueprints.yaml css fonts frej.php frej.yaml images js templates $SITE/user/themes/frej/
+    - /bin/rm -rf $SITE/cache/twig $SITE/cache/doctrine $SITE/cache/compiled

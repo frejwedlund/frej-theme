@@ -1,0 +1,46 @@
+title: Home
+extends@: default
+
+form:
+  fields:
+    tabs:
+      fields:
+        home:
+          type: tab
+          title: Home page
+          fields:
+            header.lead:
+              type: textarea
+              label: Opening line
+            header.intro:
+              type: textarea
+              label: Line under it
+            header.portrait:
+              type: text
+              label: Portrait file name
+              help: A photo uploaded to this page, for example portrait.jpg.
+            header.portrait_alt:
+              type: text
+              label: Portrait description
+            header.featured:
+              type: text
+              label: Featured work
+              help: The address of a work page, for example /works/panic-diaries.
+            header.featured_label:
+              type: text
+              label: Featured heading
+            header.featured_text:
+              type: textarea
+              label: Featured text
+            header.lately:
+              type: list
+              label: Lately
+              btnLabel: Add a line
+              fields:
+                .when:
+                  type: text
+                  label: When
+                .text:
+                  type: text
+                  label: Text
+                  help: Markdown. Put titles in *asterisks*.

@@ -1,0 +1,17 @@
+{# Click-to-load player. Expects: w = work page #}
+{% if w.header.youtube %}
+<div class="embed">
+  <a class="load" href="https://www.youtube.com/watch?v={{ w.header.youtube }}" data-embed="https://www.youtube-nocookie.com/embed/{{ w.header.youtube }}?autoplay=1" data-title="{{ w.title|e }}">{{ w.header.media_label ?: 'Play the recording' }}</a>
+  <p class="hint">Loads from YouTube when you press play.</p>
+</div>
+{% elseif w.header.soundcloud %}
+<div class="embed">
+  <a class="load" href="{{ w.header.soundcloud }}" data-kind="audio" data-embed="https://w.soundcloud.com/player/?url={{ w.header.soundcloud|url_encode }}&amp;auto_play=true&amp;visual=false" data-title="{{ w.title|e }}">{{ w.header.media_label ?: 'Play the recording' }}</a>
+  <p class="hint">Loads from SoundCloud when you press play.</p>
+</div>
+{% elseif w.header.media_url %}
+<div class="embed">
+  <a class="load" href="{{ w.header.media_url }}">{{ w.header.media_label ?: 'Play the recording' }}</a>
+  <p class="hint">Opens on another site.</p>
+</div>
+{% endif %}

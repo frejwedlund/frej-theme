@@ -1,0 +1,25 @@
+{% extends 'partials/base.html.twig' %}
+{# Newest text: its opening, the rest unfolds on click (js/site.js; without JavaScript it is shown in full). Older ones as a plain list underneath. #}
+{% block content %}
+{% set texts = page.collection({'items': '@self.children', 'order': {'by': 'date', 'dir': 'desc'}}).published.routable %}
+<section class="text-page">
+  <h1 class="page-title">{{ page.title|e }}</h1>
+  {% for t in texts %}
+    {% if loop.first %}
+  <article class="text" data-fold>
+    <h2 class="text-title"><a href="{{ t.url }}">{{ t.title|e }}</a></h2>
+    <p class="text-when">{{ (t.header.when ?: t.date|date('F Y'))|e }}</p>
+    <div class="prose">{{ t.content|raw }}</div>
+  </article>
+      {% if texts|length > 1 %}<ul class="text-list">{% endif %}
+    {% else %}
+    <li>
+      <h2><a href="{{ t.url }}">{{ t.title|e }}</a></h2>
+      <p class="text-when">{{ (t.header.when ?: t.date|date('F Y'))|e }}</p>
+      <p class="text-preview">{% if t.header.preview %}{{ t.header.preview|e }}{% else %}{{ (t.content|split('</p>')|first)|striptags|trim|safe_truncate(170)|raw }}{% endif %}</p>
+    </li>
+      {% if loop.last %}</ul>{% endif %}
+    {% endif %}
+  {% endfor %}
+</section>
+{% endblock %}

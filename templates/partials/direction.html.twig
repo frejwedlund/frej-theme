@@ -1,0 +1,6 @@
+{% set d = page.header.direction %}
+{% if d.text %}
+<section class="direction">
+{% include 'partials/dirquote.html.twig' with {d: d} %}
+</section>
+{% endif %}

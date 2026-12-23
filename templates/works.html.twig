@@ -1,0 +1,23 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+{% set works = page.collection({'items': '@self.children', 'order': {'by': 'date', 'dir': 'desc'}}) %}
+{% set filters = {'solo': 'Solo', 'chamber': 'Chamber', 'large': 'Large ensemble and orchestra', 'electronics': 'With electronics'} %}
+<section>
+  <h1 class="page-title">{{ page.title|e }}</h1>
+  {% set cover = page.header.cover ? page.media[page.header.cover] : null %}
+  {% if cover %}<figure class="top-photo">{% set cw = min(cover.get('width'), 2200) %}{% set ch = (cw * cover.get('height') / cover.get('width'))|round %}<img src="{{ cover.cropZoom(cw, ch).quality(82).url }}" width="{{ cw }}" height="{{ ch }}" alt="{{ page.header.cover_alt|e }}" style="object-position: {{ page.header.cover_focus ?: '50% 50%' }}">{% if page.header.cover_credit %}<figcaption>{{ page.header.cover_credit|e }}</figcaption>{% endif %}</figure>{% endif %}
+  <ul class="selected">
+    {% for w in works %}
+      {% if w.routable and w.header.blurb %}
+      <li>
+        <h2><a href="{{ w.url }}">{{ w.title|e }}</a></h2>
+        <p class="sel-meta">{{ w.header.year }} · {{ w.header.forces|e }}{% if w.header.duration %} · {{ w.header.duration|e }}{% endif %}</p>
+        <p class="sel-blurb">{{ w.header.blurb|e }}</p>
+      </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  <p class="more" style="margin-top:2.5rem"><a href="{{ base_url }}/repertoire">Full repertoire: all {{ works|length }} works</a></p>
+  {% if page.content %}<div class="prose" style="margin-top:2.5rem">{{ page.content|raw }}</div>{% endif %}
+</section>
+{% endblock %}

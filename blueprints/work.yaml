@@ -1,0 +1,117 @@
+title: Work
+extends@: default
+
+form:
+  fields:
+    tabs:
+      fields:
+        work:
+          type: tab
+          title: Work details
+          fields:
+            header.year:
+              type: text
+              label: Year
+              help: Shown in the catalogue, for example 2025 or 2017/2019.
+            header.forces:
+              type: text
+              label: Forces
+              help: Instrumentation as shown in the catalogue.
+            header.duration:
+              type: text
+              label: Duration (short)
+              help: For the catalogue, for example 11′30″ or c. 60′.
+            header.duration_long:
+              type: text
+              label: Duration (written out)
+              help: Optional. For the work page, for example c. 60 minutes.
+            header.category:
+              type: checkboxes
+              label: Filters
+              help: Which catalogue filters this work appears under.
+              use: keys
+              options:
+                solo: Solo
+                chamber: Chamber
+                large: Large ensemble and orchestra
+                electronics: With electronics
+            header.routable:
+              type: toggle
+              label: Has its own page
+              help: Off means the work only appears as a row in the catalogue.
+              highlight: 1
+              default: 1
+              options:
+                1: 'Yes'
+                0: 'No'
+              validate:
+                type: bool
+            header.subtitle:
+              type: text
+              label: Subtitle
+              help: Optional line under the title, for example for string quartet.
+            header.facts:
+              type: list
+              label: Facts
+              help: Extra rows in the facts list. Value accepts Markdown, so links work.
+              btnLabel: Add a fact
+              fields:
+                .label:
+                  type: text
+                  label: Label
+                .value:
+                  type: textarea
+                  label: Value
+            header.cover:
+              type: text
+              label: Cover image file name
+              help: An image uploaded to this page. Shown full width on the home page when this work is featured.
+            header.cover_alt:
+              type: text
+              label: Cover image description
+            header.description:
+              type: textarea
+              label: Description for search engines
+              help: Optional. One or two sentences shown in search results and link previews.
+            media_section:
+              type: section
+              title: Recording and score
+              underline: true
+            header.youtube:
+              type: text
+              label: YouTube video ID
+              help: Only the ID, for example aBcB_ptTcps.
+            header.soundcloud:
+              type: text
+              label: SoundCloud track address
+            header.media_url:
+              type: text
+              label: Other recording address
+              help: Used when there is no YouTube or SoundCloud entry.
+            header.media_label:
+              type: text
+              label: Recording label
+              help: Text on the play button, for example Recording (Arditti Quartet).
+            header.score_url:
+              type: text
+              label: Score address
+            header.score_label:
+              type: text
+              label: Score label
+            extra_section:
+              type: section
+              title: Quote and text
+              underline: true
+            header.quote.text:
+              type: textarea
+              label: Press quote
+            header.quote.source:
+              type: text
+              label: Quote source
+            header.excerpt_title:
+              type: text
+              label: Text excerpt heading
+            header.excerpt:
+              type: textarea
+              label: Text excerpt
+              help: A text from the piece. Blank lines separate paragraphs.

@@ -1,0 +1,15 @@
+{# Facts for search engines (schema.org). Not visible on the page. #}
+{% set home_abs = '' %}{% for p in pages.children %}{% if p.home %}{% set home_abs = p.url(true, true) %}{% endif %}{% endfor %}
+{% set same = [] %}{% for l in site.links %}{% set same = same|merge([l.url]) %}{% endfor %}
+{% set person = {'@type': 'Person', '@id': home_abs ~ '#frej-wedlund', 'name': site.title, 'url': home_abs, 'jobTitle': 'Composer', 'homeLocation': {'@type': 'Place', 'name': 'Copenhagen, Denmark'}, 'sameAs': same} %}
+{% set data = null %}
+{% if page.home %}
+  {% set data = {'@context': 'https://schema.org', '@graph': [person, {'@type': 'WebSite', 'name': site.title, 'url': home_abs, 'about': {'@id': person['@id']}}]} %}
+{% elseif page.template == 'about' %}
+  {% set data = {'@context': 'https://schema.org', '@type': 'ProfilePage', 'url': page.url(true, true), 'mainEntity': person} %}
+{% elseif page.template == 'work' %}
+  {% set data = {'@context': 'https://schema.org', '@type': 'MusicComposition', 'name': page.title, 'url': page.url(true, true), 'description': desc, 'dateCreated': page.header.year, 'composer': person} %}
+{% elseif page.template == 'text' %}
+  {% set data = {'@context': 'https://schema.org', '@type': 'Article', 'headline': page.title, 'url': page.url(true, true), 'description': desc, 'author': person} %}
+{% endif %}
+{% if data %}<script type="application/ld+json">{{ data|json_encode(constant('JSON_HEX_TAG') b-or constant('JSON_HEX_AMP'))|raw }}</script>{% endif %}
