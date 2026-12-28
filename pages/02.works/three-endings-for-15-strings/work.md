@@ -20,7 +20,7 @@ facts:
 - label: Also played
   value: Musica Vitae, Växjö, June 2017. Pulsar Festival, Copenhagen, March 2019, conducted by Jean Thorel.
 quote:
-  text: His very quiet, ethereal piece, Three endings for 15 strings, I liked very much. It was built on physical closeness and stillness. When the cello is stroked, light as a feather, it is as if the room were breathing, and the performance, with its wide, bright glades, leaves me enraptured.
+  text: I greatly enjoyed his very quiet, ethereal piece Three endings for 15 strings. It was built on physical closeness and stillness. Bowed feather-light, the cello became like breath in the room. The wide, bright clearings in the performance left me enraptured.
   source: Tina Kristina Persson, Smålandsposten (translated from Swedish)
 blurb: Fifteen strings playing very quietly. The piece starts with its busiest music and falls toward silence, three times over, with a pause of up to half a minute along the way.
 ---

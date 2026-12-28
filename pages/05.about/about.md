@@ -22,7 +22,7 @@ quote:
   text: with fortissimo body language
   source: Variations on various verbose tunes
 review:
-  text: When the cello is stroked, light as a feather, it is as if the room were breathing, and the performance, with its wide, bright glades, leaves me enraptured.
+  text: Bowed feather-light, the cello became like breath in the room. The wide, bright clearings in the performance left me enraptured.
   source: Tina Kristina Persson, Smålandsposten (translated from Swedish)
   work: Three endings for 15 strings
   work_page: /works/three-endings-for-15-strings
