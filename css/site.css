@@ -710,3 +710,10 @@ main section.direction + section { border-top: 0; }
 /* contact form: a failed send has to be noticed */
 .contact-form .notices { margin: 0 0 1.5rem; outline: 0; }
 .contact-form .notices.error { border-color: var(--accent); color: var(--accent); }
+
+/* about on phones: portrait edge to edge above the opening line (the desktop one stays beside the text) */
+.phone-photo { display: none; }
+@media (max-width: 760px) {
+  .phone-photo { display: block; width: 100vw; max-width: none; height: 78vw; margin: 0 0 1.75rem calc(50% - 50vw); object-fit: cover; object-position: 50% 12%; }
+  .about-open.has-phone-photo { padding-top: 0; margin-top: 0; }
+}

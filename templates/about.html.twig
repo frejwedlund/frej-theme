@@ -2,7 +2,9 @@
 {% block content %}
 {% set h = page.header %}
 {% set portrait = h.portrait ? page.media[h.portrait] : null %}
-<section class="about-open">
+{% set phone = h.portrait_phone ? page.media[h.portrait_phone] : null %}
+<section class="about-open{% if phone %} has-phone-photo{% endif %}">
+  {% if phone %}<img class="phone-photo" src="{{ phone.cropResize(1200, 1200).quality(82).url }}" width="1200" height="1200" alt="{{ h.portrait_alt|e }}" loading="lazy">{% endif %}
   {% if h.opening %}<h1>{{ h.opening|e }}</h1>{% endif %}
   <div class="about-top">
     <div>
