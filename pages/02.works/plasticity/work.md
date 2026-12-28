@@ -27,7 +27,7 @@ facts:
   value: Selected for Young Nordic Music 2019, festival mise-en 2019, Nordic Music Days 2019 and Universal Artists festival 2019. Longlisted for the Ivan Juritz Prize 2019.
 quote:
   text: We’re given an exciting balance between harmonic and warped materials. High-pitched tone pirouettes are mixed with muted sections where the instruments breathe together. Other moments cut like nails on chalkboards or literally sound like air raid sirens. An imaginative moment with beautiful interplay between the ensemble.
-  source: Piteå-Tidningen (free translation)
+  source: Piteå-Tidningen (translated from Swedish)
 blurb: Written for the Arditti Quartet. The first violin keeps reaching upwards, while the music around it keeps halting. The climax is a 40-second fermata on an unstable harmonic chord, and the piece ends in a drone.
 ---
 

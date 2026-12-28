@@ -23,7 +23,7 @@ quote:
   source: Variations on various verbose tunes
 review:
   text: When the cello is stroked, light as a feather, it is as if the room were breathing, and the performance, with its wide, bright glades, leaves me enraptured.
-  source: Tina Kristina Persson, Smålandsposten (free translation)
+  source: Tina Kristina Persson, Smålandsposten (translated from Swedish)
   work: Tre avslut
 before_title: Where I came from
 before: '
