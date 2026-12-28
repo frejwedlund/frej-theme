@@ -1,2 +1,5 @@
 enabled: true
-noindex: true
+noindex: false
+
+# the site's one real address, used for search engines whatever address it is opened on
+site_url: 'https://frejwedlund.se'

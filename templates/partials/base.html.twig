@@ -8,13 +8,13 @@
 <title>{{ head_title|e }}</title>
 {% set desc = page.header.description ?: (is_work ? page.title ~ ' (' ~ page.header.year ~ ')' ~ (page.header.subtitle ? ' ' ~ page.header.subtitle : '') ~ ' by ' ~ site.title ~ '.' : site.metadata.description) %}
 <meta name="description" content="{{ desc|e }}">
-{% if theme_var('noindex') or page.header.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
-<link rel="canonical" href="{{ page.url(true, true) }}">
+{% if theme_var('noindex') or page.header.noindex or uri.host starts with 'new.' %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="canonical" href="{{ (theme_var('site_url') ~ page.url) }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title|e }}">
 <meta property="og:title" content="{{ head_title|e }}">
 <meta property="og:description" content="{{ desc|e }}">
-<meta property="og:url" content="{{ page.url(true, true) }}">
+<meta property="og:url" content="{{ (theme_var('site_url') ~ page.url) }}">
 {% set share = is_work and page.header.cover ? page.media[page.header.cover] : null %}
 {% set share_url = share ? share.cropZoom(1200, 630).quality(82).url : url('theme://images/share.jpg', true) %}
 <meta property="og:image" content="{{ share_url starts with 'http' ? share_url : uri.base ~ share_url }}">
