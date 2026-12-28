@@ -39,7 +39,7 @@ before: '
   At the Royal College of Music in Stockholm I wrote lots of music, some of it good, some of it bad, but in terms of what I actually wanted to *do* with my music, I was at a loss. With the guidance of Per Mårtensson, I started to find my purpose – exploring, or more precisely searching for, an intimacy in my music through quietness and fragility.
 
 
-  I’ve been based in Copenhagen since 2018. I feel like I have found my focal point at last, but then again, I tend to change my mind every other year or so.
+  Since 2018 I’ve been based in Copenhagen, where I feel like I have found my focal point at last, as I do every other year or so.
 
   '
 portrait: gate.jpg
