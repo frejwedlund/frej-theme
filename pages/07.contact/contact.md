@@ -35,8 +35,16 @@ form:
       value: Send
   process:
   - email:
-      subject: '[frejwedlund.se] Message from {{ form.value.name|e }}'
-      body: '{% include ''forms/data.html.twig'' %}'
+      subject: Message from {{ form.value.name|raw }} via frejwedlund.se
+      content_type: text/plain
+      body: '{{ form.value.message|raw }}
+
+
+        --
+
+        Sent from the contact form on frejwedlund.se by {{ form.value.name|raw }}, {{ form.value.email|raw }}
+
+        '
       reply_to: '{{ form.value.email }}'
   - reset: true
   - redirect: /contact/sent
