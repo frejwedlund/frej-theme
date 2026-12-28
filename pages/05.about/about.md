@@ -24,7 +24,8 @@ quote:
 review:
   text: When the cello is stroked, light as a feather, it is as if the room were breathing, and the performance, with its wide, bright glades, leaves me enraptured.
   source: Tina Kristina Persson, Smålandsposten (translated from Swedish)
-  work: Tre avslut
+  work: Three endings for 15 strings
+  work_page: /works/three-endings-for-15-strings
 before_title: Where I came from
 before: '
 

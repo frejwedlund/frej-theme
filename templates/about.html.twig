@@ -21,7 +21,7 @@
 {% if h.review.text %}
 <blockquote class="praise-top band about-praise">
   <p>"{{ h.review.text|e }}"</p>
-  <footer>{{ h.review.source|e }}{% if h.review.work %}, on {{ h.review.work|e }}{% endif %}</footer>
+  <footer>{{ h.review.source|e }}{% if h.review.work %}, on {% set rp = h.review.work_page ? grav.pages.find(h.review.work_page) : null %}{% if rp %}<a href="{{ rp.url }}">{{ h.review.work|e }}</a>{% else %}{{ h.review.work|e }}{% endif %}{% endif %}</footer>
 </blockquote>
 {% endif %}
 
