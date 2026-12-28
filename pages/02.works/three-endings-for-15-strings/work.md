@@ -10,6 +10,10 @@ category:
 routable: true
 visible: false
 subtitle: Tre avslut för 15 stråkar
+audio:
+  file: three-endings.mp3
+  title: Musica Vitae, conducted by Michael Bartosch
+  note: premiere, 13 May 2016
 facts:
 - label: Premiere
   value: 13 May 2016, Utvandrarnas hus, Växjö, Musica Vitae, conducted by Michael Bartosch
