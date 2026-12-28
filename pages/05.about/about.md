@@ -5,7 +5,7 @@ direction:
   source: 'Variations on various verbose tunes'
 title: About
 menu: About
-opening: I don’t usually like composer bios, so I’ll do my best to write something else instead.
+opening: I don’t usually like composer bios, so I’ll try to write something else instead.
 now_title: ''
 now: '
 
