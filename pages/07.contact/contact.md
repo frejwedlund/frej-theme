@@ -38,8 +38,8 @@ form:
       subject: '[frejwedlund.se] Message from {{ form.value.name|e }}'
       body: '{% include ''forms/data.html.twig'' %}'
       reply_to: '{{ form.value.email }}'
-  - message: Thank you. Your message has been sent.
   - reset: true
+  - redirect: /contact/sent
 ---
 
 Write to me about performances, commissions, scores and parts.

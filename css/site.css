@@ -707,3 +707,6 @@ main section.direction + section { border-top: 0; }
 }
 /* home on phones: the photo starts between "for" and "4 performers" */
 @media (max-width: 760px) { .bleed img { object-position: 58% 58%; } }
+/* contact form: a failed send has to be noticed */
+.contact-form .notices { margin: 0 0 1.5rem; outline: 0; }
+.contact-form .notices.error { border-color: var(--accent); color: var(--accent); }

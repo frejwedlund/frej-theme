@@ -88,3 +88,26 @@
     art.appendChild(btn);
   });
 })();
+
+/* contact form: show that it is sending, and bring the result into view after the reload */
+(function () {
+  var box = document.querySelector('.contact-form');
+  if (!box) return;
+  var form = box.querySelector('form');
+  var button = box.querySelector('button[type=submit]');
+  if (form && button) {
+    var label = button.textContent;
+    form.addEventListener('submit', function () {
+      button.textContent = 'Sending…';
+      setTimeout(function () { button.disabled = true; }, 0);
+    });
+    window.addEventListener('pageshow', function () { button.disabled = false; button.textContent = label; });
+  }
+  var note = box.querySelector('.notices');
+  if (!note) return;
+  note.setAttribute('role', 'status');
+  note.setAttribute('tabindex', '-1');
+  var show = function () { note.scrollIntoView({ block: 'center' }); note.focus({ preventScroll: true }); };
+  show();
+  window.addEventListener('load', show);
+})();

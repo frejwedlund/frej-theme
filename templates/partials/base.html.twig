@@ -8,7 +8,7 @@
 <title>{{ head_title|e }}</title>
 {% set desc = page.header.description ?: (is_work ? page.title ~ ' (' ~ page.header.year ~ ')' ~ (page.header.subtitle ? ' ' ~ page.header.subtitle : '') ~ ' by ' ~ site.title ~ '.' : site.metadata.description) %}
 <meta name="description" content="{{ desc|e }}">
-{% if theme_var('noindex') %}<meta name="robots" content="noindex, nofollow">{% endif %}
+{% if theme_var('noindex') or page.header.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <link rel="canonical" href="{{ page.url(true, true) }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title|e }}">
