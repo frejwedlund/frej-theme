@@ -30,16 +30,16 @@ before: '
   I come from a family with a strong musical background, and at age 5 I asked my mom, “Does everyone in the whole world have to play the violin?”. I was pretty relieved when the answer was no. That said, I did announce that I might be interested in playing trombone, for reasons unbeknownst to everyone at the time.
 
 
-  I did not actually start playing music “properly” until I, one day, heard one of my classmates in 3rd grade play the infamous Für Elise. Not wanting to be outmatched, I picked up the piano.
+  I did not actually start playing music “properly” until I, one day, heard one of my classmates in 3rd grade play the infamous Für Elise. Not wanting to be outmatched, I picked up the piano, and the rest is history.
 
 
   After exploring many different genres and instruments, I started to realize that I enjoyed writing songs more than playing them. Eventually, it dawned on me that one could, actually, be a composer. I was lucky to find a mentor in Johan Ederfors, a local composer, an exceedingly rare thing in my home county of Jämtland.
 
 
-  At the Royal College of Music in Stockholm I wrote lots of music, some of it good, some of it bad, but in terms of what I actually wanted to *do* with my music, I was at a loss. With the guidance of Per Mårtensson, I started to find my purpose – exploring, or more precisely searching for, an intimacy in my music.
+  At the Royal College of Music in Stockholm I wrote lots of music, some of it good, some of it bad, but in terms of what I actually wanted to *do* with my music, I was at a loss. With the guidance of Per Mårtensson, I started to find my purpose – exploring, or more precisely searching for, an intimacy in my music through quietness and fragility.
 
 
-  Nowadays based in Copenhagen, I feel like I have found my focal point at last – but that is likely a naive notion.
+  I’ve been based in Copenhagen since 2018. I feel like I have found my focal point at last, but then again, I tend to change my mind every other year or so.
 
   '
 portrait: gate.jpg
