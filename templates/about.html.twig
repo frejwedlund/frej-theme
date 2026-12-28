@@ -18,12 +18,10 @@
   </div>
 </section>
 
-{% set pq = grav.pages.find(h.press_quote_from ?: '/works/plasticity') %}
-{% if pq and pq.header.quote.text %}
+{% if h.review.text %}
 <blockquote class="praise-top band about-praise">
-  {% set short = pq.header.quote.text|split('. ')|slice(0, 2)|join('. ') %}
-  <p>"{{ short|e }}{% if short|last != '.' %}.{% endif %}"</p>
-  <footer>{{ pq.header.quote.source|e }}, on <a href="{{ pq.url }}">{{ pq.title|e }}</a></footer>
+  <p>"{{ h.review.text|e }}"</p>
+  <footer>{{ h.review.source|e }}{% if h.review.work %}, on {{ h.review.work|e }}{% endif %}</footer>
 </blockquote>
 {% endif %}
 
