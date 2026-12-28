@@ -27,7 +27,7 @@ blurb: Fifteen strings playing very quietly. The piece starts with its busiest m
 
 I wanted to explore different silences and “quietnesses”, in a sort of borderland between clear and unclear, between sounding and unsounding, between pitch and noise.
 
-The piece starts with its busiest music, three violins in a fast, very soft unison that splits apart almost at once. From there it falls toward silence. It gathers itself twice more, each time with only some of the energy it had at the beginning, and that’s where the title comes from.
+The piece starts with its busiest music, fast and very soft lines that begin in unison and split apart almost at once. Within two seconds the whole ensemble is playing. From there it falls toward silence. It gathers itself twice more, each time with only some of the energy it had at the beginning, and that’s where the title comes from.
 
 After the first ending, a lone cello plays air noise for about a minute, with a faint harmonic in the double bass. Before the third there is a pause of 15 to 30 seconds, where the players stay in position and keep the tension.
 
