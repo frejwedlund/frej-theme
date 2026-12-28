@@ -18,7 +18,7 @@ featured_label: Latest major work
 featured_text: '*Panic diaries* is what happens when you try to make something out of a nervous system in disrepair, and then get panic attacks about making art about panic attacks. Four musicians, a cassette player and a self-typing typewriter. It’s an experiment in how much you can say out loud before it becomes a bit much.'
 upcoming:
 - when: '2027'
-  text: Two months at Saari Residence, Finland, working with the unschooled voice.
+  text: Two months at Saari Residence, Finland, working with the fragile, untrained voice.
 - when: In progress
   text: Concert-length work for six prepared guitars.
 - when: In progress
